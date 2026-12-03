@@ -51,9 +51,9 @@ Cleaning pipeline can be reused every month. It:
 
 Definitions agreed with the client:
 
-**Lapsed** - customers who ordered in August but did not order in September
-**Declining** - customers who ordered in both months but september order was less than half of August order
-**Active** - everyone else.
+- **Lapsed:** customers who ordered in August but did not order in September
+- **Declining:** customers who ordered in both months but september order was less than half of August order
+- **Active:** everyone else.
 
 **1. 11 customers are slipping away, costing KES 1,381,800 per month.**
 

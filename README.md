@@ -116,4 +116,4 @@ python -m streamlit run app.py
 
 ## Tech Stack
 
-Python, Streamlit, Altair, pandas, openoyxl
+Python, Streamlit, Altair, pandas, openpyxl

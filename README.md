@@ -19,23 +19,23 @@ An orders analysis for Otieno Wholesale Supplies: raw, messy Excel data cleaned,
 
 Audit script checks for:
 
-1 Blank rows
-2 Duplicate rows
-3 Missing county
-4 Misspelled county
-5 Price stored as text
-6 Negative quantities
+1. Blank rows
+2. Duplicate rows
+3. Missing county
+4. Misspelled county
+5. Price stored as text
+6. Negative quantities
 
 
 Cleaning pipeline can be reused every month. It:
 
-1 Drops blank spacer rows from Excel file
-2 Drops exact duplicates (same order number, date and amount entered twice)
-3 Standardises the counties and labels blank counties "Unknown"
-4 Converts prices to numbers
-5 Flags the negative values as returns and keeps them
-6 Saves a cleaned file as CSV for analysis 
-7 Saves the cleaning log as CSV 
+1. Drops blank spacer rows from Excel file
+2. Drops exact duplicates (same order number, date and amount entered twice)
+3. Standardises the counties and labels blank counties "Unknown"
+4. Converts prices to numbers
+5. Flags the negative values as returns and keeps them
+6. Saves a cleaned file as CSV for analysis 
+7. Saves the cleaning log as CSV 
 
 ## DATA QUALITY NOTE: OTIENO WHOLESALE, AUG TO SEP 2026
 
@@ -77,10 +77,10 @@ Kamau Stores accounts for KES 821,900 of that.
 
 The dashboard:
 
-1 Accepts an Orders CSV upload for analysing later months
-2 Filters the orders by county and/or date
-3 Downloads filtered data
-4 Shows the key charts (Revenue trend, growing customers, customers at risk)
+1. Accepts an Orders CSV upload for analysing later months
+2. Filters the orders by county and/or date
+3. Downloads filtered data
+4. Shows the key charts (Revenue trend, growing customers, customers at risk)
 
 **Expected CSV columns:** [order_date, order_no, customer, county, product, qty, unit_price, is_return, revenue]
 

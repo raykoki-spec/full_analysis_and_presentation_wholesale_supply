@@ -1,0 +1,5 @@
+step,rows_before,rows_after,why
+Drop blank rows,185,180,Empty spacer rows in the Excel file
+Drop exact duplicates,180,174,"Same order number, date and amount entered twice"
+Standardise county,174,174,17 spellings reduced to 10 counties; blanks set to Unknown
+"Convert types, flag returns",174,174,"Prices to numbers; returns kept and flagged, not deleted"

@@ -1,0 +1,175 @@
+order_date,order_no,customer,county,product,qty,unit_price,is_return,revenue
+2026-08-01,5062,Kiprono Stores,Uasin Gishu,Wheat Flour 2kg (bale),10.0,3200.0,False,32000.0
+2026-08-01,5097,Mutua Wholesale,Machakos,Maize Flour 2kg (bale),15.0,2800.0,False,42000.0
+2026-08-01,5054,Baraka Distributors,Nairobi,Wheat Flour 2kg (bale),21.0,3200.0,False,67200.0
+2026-08-02,5168,Mutiso Mini-Mart,Nairobi,Cooking Oil 5L,20.0,1850.0,False,37000.0
+2026-08-02,5103,Ochieng Supplies,Kisumu,Maize Flour 2kg (bale),12.0,2800.0,False,33600.0
+2026-08-02,5133,Rotich Traders,Uasin Gishu,Cooking Oil 5L,9.0,1850.0,False,16650.0
+2026-08-03,5052,Baraka Distributors,Nairobi,Cooking Oil 5L,13.0,1850.0,False,24050.0
+2026-08-03,5128,Omondi Shop,Kisumu,Sugar 50kg,9.0,6900.0,False,62100.0
+2026-08-03,5038,Onyango Mini-Mart,Kisumu,Wheat Flour 2kg (bale),18.0,3200.0,False,57600.0
+2026-08-03,5086,Owino Trading,Kisumu,Cooking Oil 5L,13.0,1850.0,False,24050.0
+2026-08-03,5003,Kamau Stores,Nairobi,Rice 25kg,19.0,4500.0,False,85500.0
+2026-08-03,5173,Ndungu Shop,Unknown,Sugar 50kg,3.0,6900.0,False,20700.0
+2026-08-04,5151,Juma Provisions,Mombasa,Maize Flour 2kg (bale),12.0,2800.0,False,33600.0
+2026-08-04,5040,Onyango Mini-Mart,Kisumu,Sugar 50kg,21.0,6900.0,False,144900.0
+2026-08-05,5071,Gitau Supplies,Nakuru,Rice 25kg,10.0,4500.0,False,45000.0
+2026-08-05,5092,Karanja Mart,Mombasa,Cooking Oil 5L,14.0,1850.0,False,25900.0
+2026-08-05,5157,Mohamed Wholesale,Mombasa,Wheat Flour 2kg (bale),20.0,3200.0,False,64000.0
+2026-08-06,5022,Hassan Traders,Mombasa,Sugar 50kg,29.0,6900.0,False,200100.0
+2026-08-07,5148,Kilonzo Mart,Machakos,Maize Flour 2kg (bale),22.0,2800.0,False,61600.0
+2026-08-07,5104,Ochieng Supplies,Kisumu,Wheat Flour 2kg (bale),16.0,3200.0,False,51200.0
+2026-08-07,5136,Wafula Stores,Bungoma,Maize Flour 2kg (bale),8.0,2800.0,False,22400.0
+2026-08-07,5162,Kariuki Supplies,Nakuru,Rice 25kg,9.0,4500.0,False,40500.0
+2026-08-08,5005,Kamau Stores,Nairobi,Wheat Flour 2kg (bale),21.0,3200.0,False,67200.0
+2026-08-08,5164,Langat Agencies,Kericho,Wheat Flour 2kg (bale),4.0,3200.0,False,12800.0
+2026-08-08,5006,Kamau Stores,Nairobi,Sugar 50kg,19.0,6900.0,False,131100.0
+2026-08-09,5170,Odhiambo Traders,Kisumu,Rice 25kg,3.0,4500.0,False,13500.0
+2026-08-09,5140,Wekesa Hardware,Bungoma,Wheat Flour 2kg (bale),15.0,3200.0,False,48000.0
+2026-08-09,5026,Hassan Traders,Mombasa,Sugar 50kg,35.0,6900.0,False,241500.0
+2026-08-09,5039,Onyango Mini-Mart,Kisumu,Rice 25kg,38.0,4500.0,False,171000.0
+2026-08-10,5171,Simiyu General,Bungoma,Sugar 50kg,6.0,6900.0,False,41400.0
+2026-08-11,5159,Ouma Stores,Kisumu,Sugar 50kg,14.0,6900.0,False,96600.0
+2026-08-11,5147,Kilonzo Mart,Machakos,Cooking Oil 5L,8.0,1850.0,False,14800.0
+2026-08-11,5053,Baraka Distributors,Nairobi,Sugar 50kg,11.0,6900.0,False,75900.0
+2026-08-11,5165,Langat Agencies,Kericho,Wheat Flour 2kg (bale),3.0,3200.0,False,9600.0
+2026-08-11,5080,Waweru Ltd,Nairobi,Sugar 50kg,15.0,6900.0,False,103500.0
+2026-08-11,5163,Kariuki Supplies,Nakuru,Sugar 50kg,22.0,6900.0,False,151800.0
+2026-08-12,5002,Kamau Stores,Nairobi,Wheat Flour 2kg (bale),21.0,3200.0,False,67200.0
+2026-08-12,5108,Njoroge General,Nairobi,Rice 25kg,6.0,4500.0,False,27000.0
+2026-08-12,5150,Juma Provisions,Mombasa,Wheat Flour 2kg (bale),9.0,3200.0,False,28800.0
+2026-08-12,5114,Kiprop Agrovet,Uasin Gishu,Cooking Oil 5L,4.0,1850.0,False,7400.0
+2026-08-12,5146,Kilonzo Mart,Machakos,Rice 25kg,14.0,4500.0,False,63000.0
+2026-08-12,5142,Wekesa Hardware,Bungoma,Wheat Flour 2kg (bale),12.0,3200.0,False,38400.0
+2026-08-13,5021,Hassan Traders,Mombasa,Cooking Oil 5L,40.0,1850.0,False,74000.0
+2026-08-13,5085,Owino Trading,Kisumu,Sugar 50kg,16.0,6900.0,False,110400.0
+2026-08-13,5024,Hassan Traders,Mombasa,Rice 25kg,30.0,4500.0,False,135000.0
+2026-08-13,5161,Kariuki Supplies,Nakuru,Wheat Flour 2kg (bale),18.0,3200.0,False,57600.0
+2026-08-13,5001,Kamau Stores,Nairobi,Cooking Oil 5L,22.0,1850.0,False,40700.0
+2026-08-14,5154,Mohamed Wholesale,Mombasa,Cooking Oil 5L,20.0,1850.0,False,37000.0
+2026-08-14,5007,Kamau Stores,Nairobi,Rice 25kg,27.0,4500.0,False,121500.0
+2026-08-14,5167,Mutiso Mini-Mart,Nairobi,Sugar 50kg,14.0,6900.0,False,96600.0
+2026-08-15,5070,Gitau Supplies,Nakuru,Maize Flour 2kg (bale),21.0,2800.0,False,58800.0
+2026-08-15,5137,Wafula Stores,Bungoma,Wheat Flour 2kg (bale),5.0,3200.0,False,16000.0
+2026-08-15,5087,Owino Trading,Kisumu,Cooking Oil 5L,16.0,1850.0,False,29600.0
+2026-08-15,5079,Waweru Ltd,Nairobi,Rice 25kg,21.0,4500.0,False,94500.0
+2026-08-15,5174,Ndungu Shop,Kiambu,Wheat Flour 2kg (bale),9.0,3200.0,False,28800.0
+2026-08-16,5041,Onyango Mini-Mart,Kisumu,Sugar 50kg,33.0,6900.0,False,227700.0
+2026-08-16,5145,Kilonzo Mart,Machakos,Rice 25kg,8.0,4500.0,False,36000.0
+2026-08-16,5115,Kiprop Agrovet,Uasin Gishu,Sugar 50kg,3.0,6900.0,False,20700.0
+2026-08-17,5078,Waweru Ltd,Nairobi,Rice 25kg,19.0,4500.0,False,85500.0
+2026-08-18,5037,Onyango Mini-Mart,Kisumu,Wheat Flour 2kg (bale),22.0,3200.0,False,70400.0
+2026-08-18,5069,Gitau Supplies,Nakuru,Wheat Flour 2kg (bale),10.0,3200.0,False,32000.0
+2026-08-18,5004,Kamau Stores,Nairobi,Rice 25kg,20.0,4500.0,False,90000.0
+2026-08-18,5025,Hassan Traders,Mombasa,Sugar 50kg,30.0,6900.0,False,207000.0
+2026-08-18,5008,Kamau Stores,Nairobi,Wheat Flour 2kg (bale),27.0,3200.0,False,86400.0
+2026-08-18,5077,Waweru Ltd,Nairobi,Sugar 50kg,16.0,6900.0,False,110400.0
+2026-08-19,5020,Hassan Traders,Mombasa,Cooking Oil 5L,38.0,1850.0,False,70300.0
+2026-08-19,5141,Wekesa Hardware,Bungoma,Rice 25kg,9.0,4500.0,False,40500.0
+2026-08-20,5036,Onyango Mini-Mart,Unknown,Maize Flour 2kg (bale),28.0,2800.0,False,78400.0
+2026-08-20,5051,Baraka Distributors,Nairobi,Rice 25kg,19.0,4500.0,False,85500.0
+2026-08-21,5160,Ouma Stores,Kisumu,Cooking Oil 5L,14.0,1850.0,False,25900.0
+2026-08-21,5109,Njoroge General,Nairobi,Maize Flour 2kg (bale),-3.0,2800.0,True,-8400.0
+2026-08-21,5060,Kiprono Stores,Uasin Gishu,Sugar 50kg,20.0,6900.0,False,138000.0
+2026-08-21,5118,Okoth Retail,Kisumu,Cooking Oil 5L,5.0,1850.0,False,9250.0
+2026-08-22,5110,Njoroge General,Nairobi,Maize Flour 2kg (bale),3.0,2800.0,False,8400.0
+2026-08-22,5129,Omondi Shop,Kisumu,Wheat Flour 2kg (bale),3.0,3200.0,False,9600.0
+2026-08-22,5169,Odhiambo Traders,Kisumu,Cooking Oil 5L,4.0,1850.0,False,7400.0
+2026-08-22,5105,Ochieng Supplies,Kisumu,Sugar 50kg,-9.0,6900.0,True,-62100.0
+2026-08-22,5061,Kiprono Stores,Uasin Gishu,Wheat Flour 2kg (bale),15.0,3200.0,False,48000.0
+2026-08-23,5099,Mutua Wholesale,Machakos,Maize Flour 2kg (bale),16.0,2800.0,False,44800.0
+2026-08-23,5093,Karanja Mart,Mombasa,Wheat Flour 2kg (bale),15.0,3200.0,False,48000.0
+2026-08-24,5063,Kiprono Stores,Uasin Gishu,Maize Flour 2kg (bale),16.0,2800.0,False,44800.0
+2026-08-25,5023,Hassan Traders,Mombasa,Maize Flour 2kg (bale),-24.0,2800.0,True,-67200.0
+2026-08-25,5091,Karanja Mart,Mombasa,Rice 25kg,12.0,4500.0,False,54000.0
+2026-08-25,5172,Simiyu General,Bungoma,Sugar 50kg,8.0,6900.0,False,55200.0
+2026-08-25,5119,Okoth Retail,Kisumu,Wheat Flour 2kg (bale),9.0,3200.0,False,28800.0
+2026-08-26,5050,Baraka Distributors,Unknown,Maize Flour 2kg (bale),8.0,2800.0,False,22400.0
+2026-08-27,5122,Mwangi & Sons,Nyeri,Rice 25kg,8.0,4500.0,False,36000.0
+2026-08-28,5132,Rotich Traders,Uasin Gishu,Sugar 50kg,6.0,6900.0,False,41400.0
+2026-08-29,5068,Gitau Supplies,Nakuru,Wheat Flour 2kg (bale),21.0,3200.0,False,67200.0
+2026-08-29,5143,Wekesa Hardware,Bungoma,Wheat Flour 2kg (bale),12.0,3200.0,False,38400.0
+2026-08-29,5124,Mwangi & Sons,Nyeri,Wheat Flour 2kg (bale),20.0,3200.0,False,64000.0
+2026-08-29,5155,Mohamed Wholesale,Mombasa,Sugar 50kg,22.0,6900.0,False,151800.0
+2026-08-29,5166,Mutiso Mini-Mart,Nairobi,Wheat Flour 2kg (bale),11.0,3200.0,False,35200.0
+2026-08-30,5098,Mutua Wholesale,Machakos,Sugar 50kg,22.0,6900.0,False,151800.0
+2026-08-30,5123,Mwangi & Sons,Nyeri,Wheat Flour 2kg (bale),10.0,3200.0,False,32000.0
+2026-08-30,5156,Mohamed Wholesale,Mombasa,Maize Flour 2kg (bale),8.0,2800.0,False,22400.0
+2026-08-30,5152,Juma Provisions,Mombasa,Cooking Oil 5L,18.0,1850.0,False,33300.0
+2026-08-30,5158,Ouma Stores,Kisumu,Sugar 50kg,8.0,6900.0,False,55200.0
+2026-09-01,5059,Baraka Distributors,Nairobi,Rice 25kg,10.0,4500.0,False,45000.0
+2026-09-01,5043,Onyango Mini-Mart,Kisumu,Rice 25kg,34.0,4500.0,False,153000.0
+2026-09-01,5095,Karanja Mart,Mombasa,Maize Flour 2kg (bale),12.0,2800.0,False,33600.0
+2026-09-02,5016,Kamau Stores,Nairobi,Sugar 50kg,31.0,6900.0,False,213900.0
+2026-09-02,5072,Gitau Supplies,Nakuru,Maize Flour 2kg (bale),16.0,2800.0,False,44800.0
+2026-09-02,5100,Mutua Wholesale,Machakos,Rice 25kg,12.0,4500.0,False,54000.0
+2026-09-02,5010,Kamau Stores,Nairobi,Maize Flour 2kg (bale),36.0,2800.0,False,100800.0
+2026-09-03,5035,Hassan Traders,Mombasa,Maize Flour 2kg (bale),24.0,2800.0,False,67200.0
+2026-09-03,5018,Kamau Stores,Nairobi,Wheat Flour 2kg (bale),32.0,3200.0,False,102400.0
+2026-09-04,5034,Hassan Traders,Mombasa,Sugar 50kg,30.0,6900.0,False,207000.0
+2026-09-05,5044,Onyango Mini-Mart,Kisumu,Wheat Flour 2kg (bale),29.0,3200.0,False,92800.0
+2026-09-05,5030,Hassan Traders,Mombasa,Cooking Oil 5L,18.0,1850.0,False,33300.0
+2026-09-06,5102,Mutua Wholesale,Machakos,Wheat Flour 2kg (bale),18.0,3200.0,False,57600.0
+2026-09-06,5028,Hassan Traders,Mombasa,Rice 25kg,20.0,4500.0,False,90000.0
+2026-09-07,5074,Gitau Supplies,Nakuru,Maize Flour 2kg (bale),11.0,2800.0,False,30800.0
+2026-09-07,5049,Onyango Mini-Mart,Kisumu,Sugar 50kg,25.0,6900.0,False,172500.0
+2026-09-07,5107,Ochieng Supplies,Kisumu,Cooking Oil 5L,19.0,1850.0,False,35150.0
+2026-09-07,5009,Kamau Stores,Nairobi,Wheat Flour 2kg (bale),38.0,3200.0,False,121600.0
+2026-09-07,5081,Waweru Ltd,Nairobi,Sugar 50kg,9.0,6900.0,False,62100.0
+2026-09-07,5138,Wafula Stores,Bungoma,Maize Flour 2kg (bale),7.0,2800.0,False,19600.0
+2026-09-25,5131,Omondi Shop,Kisumu,Rice 25kg,8.0,4500.0,False,36000.0
+2026-09-08,5111,Njoroge General,Nairobi,Cooking Oil 5L,7.0,1850.0,False,12950.0
+2026-09-08,5127,Mwangi & Sons,Nyeri,Wheat Flour 2kg (bale),18.0,3200.0,False,57600.0
+2026-09-21,5082,Waweru Ltd,Nairobi,Rice 25kg,19.0,4500.0,False,85500.0
+2026-09-08,5083,Waweru Ltd,Nairobi,Rice 25kg,15.0,4500.0,False,67500.0
+2026-09-09,5090,Owino Trading,Kisumu,Maize Flour 2kg (bale),9.0,2800.0,False,25200.0
+2026-09-09,5112,Njoroge General,Nairobi,Rice 25kg,4.0,4500.0,False,18000.0
+2026-09-09,5134,Rotich Traders,Uasin Gishu,Rice 25kg,5.0,4500.0,False,22500.0
+2026-09-10,5045,Onyango Mini-Mart,Kisumu,Maize Flour 2kg (bale),34.0,2800.0,False,95200.0
+2026-09-10,5139,Wafula Stores,Bungoma,Sugar 50kg,3.0,6900.0,False,20700.0
+2026-09-10,5101,Mutua Wholesale,Machakos,Cooking Oil 5L,18.0,1850.0,False,33300.0
+2026-09-10,5012,Kamau Stores,Nairobi,Sugar 50kg,29.0,6900.0,False,200100.0
+2026-09-10,5121,Okoth Retail,Kisumu,Sugar 50kg,4.0,6900.0,False,27600.0
+2026-09-10,5014,Kamau Stores,Nairobi,Cooking Oil 5L,32.0,1850.0,False,59200.0
+2026-09-11,5031,Hassan Traders,Mombasa,Wheat Flour 2kg (bale),36.0,3200.0,False,115200.0
+2026-09-11,5017,Kamau Stores,Nairobi,Wheat Flour 2kg (bale),28.0,3200.0,False,89600.0
+2026-09-11,5076,Gitau Supplies,Nakuru,Maize Flour 2kg (bale),15.0,2800.0,False,42000.0
+2026-09-12,5046,Onyango Mini-Mart,Kisumu,Cooking Oil 5L,34.0,1850.0,False,62900.0
+2026-09-12,5149,Kilonzo Mart,Machakos,Cooking Oil 5L,12.0,1850.0,False,22200.0
+2026-09-13,5056,Baraka Distributors,Nairobi,Maize Flour 2kg (bale),22.0,2800.0,False,61600.0
+2026-09-13,5117,Kiprop Agrovet,Uasin Gishu,Maize Flour 2kg (bale),4.0,2800.0,False,11200.0
+2026-09-13,5058,Baraka Distributors,Nairobi,Sugar 50kg,15.0,6900.0,False,103500.0
+2026-09-15,5075,Gitau Supplies,Nakuru,Maize Flour 2kg (bale),16.0,2800.0,False,44800.0
+2026-09-15,5126,Mwangi & Sons,Nyeri,Sugar 50kg,21.0,6900.0,False,144900.0
+2026-09-16,5073,Gitau Supplies,Nakuru,Wheat Flour 2kg (bale),16.0,3200.0,False,51200.0
+2026-09-16,5135,Rotich Traders,Uasin Gishu,Rice 25kg,3.0,4500.0,False,13500.0
+2026-09-16,5029,Hassan Traders,Mombasa,Rice 25kg,18.0,4500.0,False,81000.0
+2026-09-17,5116,Kiprop Agrovet,Uasin Gishu,Rice 25kg,4.0,4500.0,False,18000.0
+2026-09-17,5153,Juma Provisions,Mombasa,Cooking Oil 5L,14.0,1850.0,False,25900.0
+2026-09-17,5088,Owino Trading,Kisumu,Sugar 50kg,13.0,6900.0,False,89700.0
+2026-09-17,5065,Kiprono Stores,Uasin Gishu,Rice 25kg,12.0,4500.0,False,54000.0
+2026-09-18,5066,Kiprono Stores,Uasin Gishu,Cooking Oil 5L,12.0,1850.0,False,22200.0
+2026-09-18,5113,Njoroge General,Nairobi,Cooking Oil 5L,5.0,1850.0,False,9250.0
+2026-09-18,5047,Onyango Mini-Mart,Kisumu,Rice 25kg,35.0,4500.0,False,157500.0
+2026-09-19,5013,Kamau Stores,Nairobi,Rice 25kg,20.0,4500.0,False,90000.0
+2026-09-20,5096,Karanja Mart,Mombasa,Cooking Oil 5L,9.0,1850.0,False,16650.0
+2026-09-21,5032,Hassan Traders,Mombasa,Wheat Flour 2kg (bale),37.0,3200.0,False,118400.0
+2026-09-21,5125,Mwangi & Sons,Nyeri,Maize Flour 2kg (bale),10.0,2800.0,False,28000.0
+2026-09-21,5055,Baraka Distributors,Nairobi,Cooking Oil 5L,20.0,1850.0,False,37000.0
+2026-09-22,5084,Waweru Ltd,Nairobi,Sugar 50kg,10.0,6900.0,False,69000.0
+2026-09-22,5019,Kamau Stores,Unknown,Sugar 50kg,40.0,6900.0,False,276000.0
+2026-09-23,5094,Karanja Mart,Mombasa,Maize Flour 2kg (bale),20.0,2800.0,False,56000.0
+2026-09-24,5042,Onyango Mini-Mart,Kisumu,Maize Flour 2kg (bale),28.0,2800.0,False,78400.0
+2026-09-24,5067,Kiprono Stores,Uasin Gishu,Maize Flour 2kg (bale),22.0,2800.0,False,61600.0
+2026-09-25,5120,Okoth Retail,Kisumu,Wheat Flour 2kg (bale),6.0,3200.0,False,19200.0
+2026-09-25,5015,Kamau Stores,Nairobi,Sugar 50kg,23.0,6900.0,False,158700.0
+2026-09-25,5011,Kamau Stores,Nairobi,Wheat Flour 2kg (bale),31.0,3200.0,False,99200.0
+2026-09-26,5057,Baraka Distributors,Nairobi,Rice 25kg,14.0,4500.0,False,63000.0
+2026-09-26,5130,Omondi Shop,Kisumu,Sugar 50kg,5.0,6900.0,False,34500.0
+2026-09-26,5048,Onyango Mini-Mart,Kisumu,Rice 25kg,37.0,4500.0,False,166500.0
+2026-09-26,5033,Hassan Traders,Mombasa,Sugar 50kg,39.0,6900.0,False,269100.0
+2026-09-27,5106,Ochieng Supplies,Kisumu,Sugar 50kg,16.0,6900.0,False,110400.0
+2026-09-28,5064,Kiprono Stores,Uasin Gishu,Rice 25kg,21.0,4500.0,False,94500.0
+2026-09-29,5027,Hassan Traders,Mombasa,Cooking Oil 5L,39.0,1850.0,False,72150.0
+2026-09-29,5144,Wekesa Hardware,Bungoma,Rice 25kg,15.0,4500.0,False,67500.0
+2026-09-30,5089,Owino Trading,Kisumu,Maize Flour 2kg (bale),9.0,2800.0,False,25200.0

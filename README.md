@@ -1,5 +1,7 @@
 ## OTIENO WHOLESALE CHURN ANALYSIS
 
+https://ray-fullanalysisandpresentationwholesalesupply-app.streamlit.app
+
 An orders analysis for Otieno Wholesale Supplies: raw, messy Excel data cleaned, analysed, charted and reported.
 
 >The data used in this project is synthetic, generated for analysis practice.
@@ -52,7 +54,7 @@ Cleaning pipeline can be reused every month. It:
 Definitions agreed with the client:
 
 - **Lapsed:** customers who ordered in August but did not order in September
-- **Declining:** customers who ordered in both months but september order was less than half of August order
+- **Declining:** customers who ordered in both months but September order was less than half of August order
 - **Active:** everyone else.
 
 **1. 11 customers are slipping away, costing KES 1,381,800 per month.**
@@ -61,11 +63,11 @@ Definitions agreed with the client:
 
 They spent KES 1,497,400 in August and KES 115,600 in September. 8 placed no September order while 3 cut spend by more than half. Call the 8 lapsed accounts this week, prioritize the largest.
 
-**2. September looked flat because top 3 customers grew from 38% in August to 62% in September.** 
+**2. Revenue fell only 2.5%, but three customers now hold 62% of it.** 
 
 ![top_3_customers](charts/2_revenue_by_customer.png)
 
-Kamau Stores, Hassan Traders and Onyango Mini-Mart now hold 62% of September revenue, up from 38% in August. Losing Kamau Stores alone (KES 1,511,500 in September) would cost more than all 11 at-risk customers combined, and losing either of the other two would cost about 70 to 75% as much.
+Kamau Stores, Hassan Traders and Onyango Mini-Mart now hold 62% of September revenue, up from 39% in August. Losing Kamau Stores alone (KES 1,511,500 in September) would cost more than the KES 1,381,800 lost from the 11 at-risk customers combined, and losing either of the other two would cost about 70 to 75% as much.
 
 **3. 3 customers are growing, adding +KES 1,043,250 vs August**
 
@@ -110,7 +112,7 @@ python -m streamlit run app.py
 | `data/raw/` | Client's raw data: `otieno_orders_practice.xlsx` |
 | `output/` | At-risk customers list: `at_risk_customers.xlsx` |
 | `app.py` | Streamlit dashboard |
-| `audit_script.py` | Checking for errors in the raw file ` |
+| `audit_script.py` | Checking for errors in the raw file |
 | `data_cleaning_pipeline.py` | Cleans raw data and logs each step |
 | `pivot.py` | Builds the analysis and charts | 
 

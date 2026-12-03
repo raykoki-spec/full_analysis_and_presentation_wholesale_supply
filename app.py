@@ -2,6 +2,8 @@ import altair as alt
 import streamlit as st
 import pandas as pd
 
+st.set_page_config(page_title="Churn Dashboard", page_icon="📉", layout="wide")
+
 st.title("Otieno Wholesale Orders")
 
 st.subheader("Upload your order file")

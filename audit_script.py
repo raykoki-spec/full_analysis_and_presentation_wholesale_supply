@@ -2,7 +2,7 @@ import pandas as pd
 
 xl = pd.ExcelFile("data/raw/otieno_orders_practice.xlsx")
 print("Sheets:", xl.sheet_names)
-raw = pd.read_excel(xl, sheet_name="Orders", skiprows=2)   # 2 title rows sit above the header
+raw = pd.read_excel(xl, sheet_name="Orders", skiprows=2) 
 print("Shape:", raw.shape)
 print(raw.head(3).to_string())
 
@@ -27,14 +27,3 @@ def audit(df):
 
 audit(raw)
 
-
-
-# Client data file 
-"""
-otieno-churn-analysis/
-  data/
-    raw/            # client's original file, never edited, never pushed to a public repo
-    clean/          # orders_clean.csv + cleaning_log.csv
-  clean.py          # today's pipeline
-  data_quality_note.md
-  README.md"""

@@ -1,8 +1,9 @@
 import altair as alt
-
 import streamlit as st
 import pandas as pd
+
 st.title("Otieno Wholesale Orders")
+
 st.subheader("Upload your order file")
 
 uploaded = st.file_uploader("Choose a CSV file", type=["csv"])
@@ -14,6 +15,7 @@ else:
     df = pd.read_csv("data/clean/orders_clean.csv", parse_dates=["order_date"])
 
 col1, col2 = st.columns(2)
+
 with col1:
     start_date = st.date_input("From", df["order_date"].min())
 with col2:
@@ -51,11 +53,12 @@ df["month"] = df["order_date"].dt.strftime("%b")
 
 monthly = df.pivot_table(index="customer", columns="month", values="revenue",
                          aggfunc="sum", fill_value=0)[["Aug", "Sep"]]
+
 aug_total = monthly["Aug"].sum()
+
 sep_total = monthly["Sep"].sum()
 
 change = f"{(sep_total / aug_total - 1):+.1%}"
-
 
 st.subheader("Monthly Revenue Change")
 
@@ -174,8 +177,6 @@ chart_growing = (
 )
 
 st.altair_chart(chart_growing, use_container_width=True)
-
-
 
 # Risk by county
 

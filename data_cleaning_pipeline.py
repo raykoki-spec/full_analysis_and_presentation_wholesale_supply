@@ -65,17 +65,3 @@ print("Counties:", sorted(clean_df["county"].unique()))
 assert clean_df["order_no"].is_unique, "Duplicate order numbers remain"
 clean_df.to_csv("data/clean/orders_clean.csv", index=False)
 pd.DataFrame(decisions).to_csv("data/clean/cleaning_log.csv", index=False)
-
-"""
-Build two more the same way: 
-at-risk revenue by county (Mombasa leads),
-and each customer's share of September revenue (the top three hold 62%).
-"""
-
-## Milestone
-
-"""
-Milestone check from Day 31: 
-by tonight the charts are done and the Week 5 Streamlit dashboard is 
-reading orders_clean.csv and deployed. Send the client a two-line progress update.
-"""
